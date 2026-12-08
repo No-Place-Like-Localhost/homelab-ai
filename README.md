@@ -28,6 +28,22 @@ Version 11.0 replaces Ollama and OpenWebUI with Lemonade Server, which provides 
 - [Validation](#validation)
 - [Repository files](#repository-files)
 
+# Download and run on fresh Ubuntu installation
+---
+
+wget [https://github.com/No-Place-Like-Localhost/homelab-ai/ai-prod-setup-v11.0.sh](https://github.com/No-Place-Like-Localhost/homelab-ai/blob/main/ai-prod-setup-v11.0.sh)
+
+---
+
+chmod +x ai-prod-setup-v11.0.sh
+
+---
+
+sudo ./ai-prod-setup-v11.0.sh
+
+---
+
+
 ## Architecture
 
 ```mermaid
