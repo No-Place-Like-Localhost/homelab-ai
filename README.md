@@ -10,6 +10,19 @@ Self-hosted AI and infrastructure monitoring for Ubuntu Server, powered by **Lem
 
 Version 11.0 replaces Ollama and OpenWebUI with Lemonade Server, which provides a built-in AI interface and an OpenAI-compatible API. The installer deploys the remaining services using Docker Compose, retains persistent data and avoids unnecessary changes to the host operating system.
 
+---
+
+> ## Quick and dirty
+> wget [https://github.com/No-Place-Like-Localhost/homelab-ai/ai-prod-setup-v11.0.sh](https://github.com/No-Place-Like-Localhost/homelab-ai/blob/main/ai-prod-setup-v11.0.sh)
+>
+> chmod +x ai-prod-setup-v11.0.sh
+>
+> sudo ./ai-prod-setup-v11.0.sh
+>
+
+---
+
+
 > [!IMPORTANT]
 > **Release status: deployment candidate.** Bash syntax and 12 offline regression tests have passed. A live Docker deployment, model inference, AMD GPU acceleration, legacy migration and end-to-end Agent Zero integration have not been independently validated. Test on a disposable Ubuntu VM before deploying to a production system.
 
@@ -27,21 +40,6 @@ Version 11.0 replaces Ollama and OpenWebUI with Lemonade Server, which provides 
 - [Security and limitations](#security-and-limitations)
 - [Validation](#validation)
 - [Repository files](#repository-files)
-
-# Download and run on fresh Ubuntu installation
----
-
-wget [https://github.com/No-Place-Like-Localhost/homelab-ai/ai-prod-setup-v11.0.sh](https://github.com/No-Place-Like-Localhost/homelab-ai/blob/main/ai-prod-setup-v11.0.sh)
-
----
-
-chmod +x ai-prod-setup-v11.0.sh
-
----
-
-sudo ./ai-prod-setup-v11.0.sh
-
----
 
 
 ## Architecture
